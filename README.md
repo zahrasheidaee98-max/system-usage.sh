@@ -1,5 +1,4 @@
-# system-usage.sh
-A Bash script to monitor Linux system resources, including CPU, memory, disk, swap usage, and running processes.
+
 # System Usage Monitor
 
 A Bash-based Linux system monitoring script designed to collect and report essential system resource information.
